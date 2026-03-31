@@ -1,0 +1,3 @@
+export function Footer() {
+  return <footer className="border-t border-white/10 bg-slate-950 py-12 text-slate-400"><div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 sm:px-6 lg:px-8"><p className="text-lg font-semibold text-amber-300">BCN NETWORK</p><p className="max-w-2xl text-sm leading-6">Production-ready newsroom stack with SSR home page, optimized article rendering, secure admin authentication, and cache-first backend APIs.</p><p className="text-xs text-slate-500">© 2026 BCN Network. All rights reserved.</p></div></footer>;
+}
